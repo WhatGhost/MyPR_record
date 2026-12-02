@@ -8,17 +8,17 @@
 
 | PR 总数 | 已合并 | Open | 未合并关闭 | Draft | 贡献仓库 | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 104 | 68 | 27 | 9 | 1 | 27 | 88.3% | 65.4% |
+| 106 | 68 | 29 | 9 | 1 | 28 | 88.3% | 64.2% |
 
 | 新增代码 | 删除代码 | 变更文件 |
 | ---: | ---: | ---: |
-| +236,831 | -1,393 | 1,049 |
+| +240,481 | -1,455 | 1,108 |
 
 ## 年度统计
 
 | 年份 | PR | 已合并 | Open | 未合并关闭 | 贡献仓库 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 79 | 47 | 27 | 5 | 19 |
+| 2026 | 81 | 47 | 29 | 5 | 20 |
 | 2025 | 3 | 1 | 0 | 2 | 2 |
 | 2024 | 2 | 2 | 0 | 0 | 1 |
 | 2023 | 9 | 9 | 0 | 0 | 2 |
@@ -32,8 +32,8 @@
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 19 | 19 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | 8 | 3 | 5 | 0 | 0 | 100.0% | 37.5% |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | 8 | 3 | 5 | 0 | 0 | 100.0% | 37.5% |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 7 | 0 | 6 | 1 | 0 | 0.0% | 0.0% |
 | [PaddlePaddle/CINN](https://github.com/PaddlePaddle/CINN) | 7 | 7 | 0 | 0 | 0 | 100.0% | 100.0% |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 6 | 0 | 5 | 1 | 0 | 0.0% | 0.0% |
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | 6 | 6 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 5 | 0 | 4 | 1 | 0 | 0.0% | 0.0% |
 | [ByteDance-Seed/Triton-distributed](https://github.com/ByteDance-Seed/Triton-distributed) | 4 | 3 | 0 | 1 | 0 | 75.0% | 75.0% |
@@ -56,6 +56,7 @@
 | [opendatalab/MinerU](https://github.com/opendatalab/MinerU) | 1 | 0 | 0 | 1 | 0 | 0.0% | 0.0% |
 | [Tencent/hpc-ops](https://github.com/Tencent/hpc-ops) | 1 | 0 | 1 | 0 | 0 | — | 0.0% |
 | [thu-pacman/chitu](https://github.com/thu-pacman/chitu) | 1 | 1 | 0 | 0 | 0 | 100.0% | 100.0% |
+| [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | 1 | 0 | 1 | 0 | 0 | — | 0.0% |
 
 ## PR 明细
 
@@ -63,6 +64,8 @@
 
 | 仓库 | Pull Request | 状态 | 创建日期 | 合并日期 | 代码变更 | 标签 | 分类 | 备注 |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
+| [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | [#1 Test Buildkite ROCm CI for PR #913](https://github.com/WhatGhost/vllm-gr/pull/1) | 🟢 Open | 2026-12-02 | — | +3,587 / -48 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟢 Open | 2026-12-01 | — | +63 / -14 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1776 perf(minimax_h3): allow aiter_attn in the video VAE and accept dense 4-D input in aiter_attn](https://github.com/ModelTC/LightX2V/pull/1776) | 🟢 Open | 2026-12-01 | — | +9 / -2 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1775 perf(fp8): use one tuned fp8-triton GEMM config on RDNA4 and fix int32 row offsets and unmasked scale/bias loads](https://github.com/ModelTC/LightX2V/pull/1775) | 🟢 Open | 2026-12-01 | — | +51 / -9 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1774 perf(fp8): store e4m3 directly in fp8_quantize_triton instead of an FP32 temporary plus a cast](https://github.com/ModelTC/LightX2V/pull/1774) | 🟢 Open | 2026-12-01 | — | +3 / -4 | — | — | — |
