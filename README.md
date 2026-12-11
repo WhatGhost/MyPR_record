@@ -8,17 +8,17 @@
 
 | PR 总数 | 已合并 | Open | 未合并关闭 | Draft | 贡献仓库 | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 110 | 69 | 32 | 9 | 1 | 28 | 88.5% | 62.7% |
+| 110 | 70 | 30 | 10 | 1 | 28 | 87.5% | 63.6% |
 
 | 新增代码 | 删除代码 | 变更文件 |
 | ---: | ---: | ---: |
-| +242,547 | -1,436 | 1,128 |
+| +243,249 | -1,465 | 1,136 |
 
 ## 年度统计
 
 | 年份 | PR | 已合并 | Open | 未合并关闭 | 贡献仓库 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 85 | 48 | 32 | 5 | 20 |
+| 2026 | 85 | 49 | 30 | 6 | 20 |
 | 2025 | 3 | 1 | 0 | 2 | 2 |
 | 2024 | 2 | 2 | 0 | 0 | 1 |
 | 2023 | 9 | 9 | 0 | 0 | 2 |
@@ -29,10 +29,10 @@
 
 | 仓库 | PR | 已合并 | Open | 未合并关闭 | Draft | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 21 | 20 | 1 | 0 | 0 | 100.0% | 95.2% |
+| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 21 | 21 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | 9 | 3 | 6 | 0 | 0 | 100.0% | 33.3% |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | 8 | 3 | 5 | 0 | 0 | 100.0% | 37.5% |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 8 | 0 | 7 | 1 | 0 | 0.0% | 0.0% |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 8 | 0 | 6 | 2 | 0 | 0.0% | 0.0% |
 | [PaddlePaddle/CINN](https://github.com/PaddlePaddle/CINN) | 7 | 7 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | 6 | 6 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | 5 | 0 | 4 | 1 | 0 | 0.0% | 0.0% |
@@ -65,28 +65,28 @@
 | 仓库 | Pull Request | 状态 | 创建日期 | 合并日期 | 代码变更 | 标签 | 分类 | 备注 |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1798 aiter_attn: bhsd views on RDNA4 (gfx1200/gfx1201) so CK FMHA schedules workgroups head-major](https://github.com/ModelTC/LightX2V/pull/1798) | 🟢 Open | 2026-12-10 | — | +30 / -0 | — | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4414 perf(spec): score DFlash2 candidates through the FP8 head copy without the vocabulary-parallel top-k](https://github.com/lightseekorg/tokenspeed/pull/4414) | 🟢 Open | 2026-12-09 | — | +216 / -6 | — | — | — |
-| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#449 perf(amd): add gfx942 kernels for six per-head norm / RoPE ops](https://github.com/flagos-ai/FlagGems-sglang/pull/449) | 🟢 Open | 2026-12-08 | — | +1,487 / -0 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4414 perf(spec): score DFlash2 candidates through the FP8 head copy without the vocabulary-parallel top-k](https://github.com/lightseekorg/tokenspeed/pull/4414) | 🟢 Open | 2026-12-09 | — | +616 / -19 | — | — | — |
+| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#449 perf(amd): add gfx942 kernels for six per-head norm / RoPE ops](https://github.com/flagos-ai/FlagGems-sglang/pull/449) | 🟣 Merged | 2026-12-08 | 2026-12-11 | +1,487 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#445 fix(amd): add gfx942 backend and fix six ops that fail on it](https://github.com/flagos-ai/FlagGems-sglang/pull/445) | 🟣 Merged | 2026-12-03 | 2026-12-04 | +571 / -0 | — | — | — |
 | [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | [#1 Test Buildkite ROCm CI for PR #913](https://github.com/WhatGhost/vllm-gr/pull/1) | 🟢 Open | 2026-12-02 | — | +3,587 / -48 | ready | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟢 Open | 2026-12-01 | — | +63 / -14 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟢 Open | 2026-12-01 | — | +80 / -19 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1776 perf(minimax_h3): allow aiter_attn in the video VAE and accept dense 4-D input in aiter_attn](https://github.com/ModelTC/LightX2V/pull/1776) | 🟢 Open | 2026-12-01 | — | +9 / -2 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1775 perf(fp8): use one tuned fp8-triton GEMM config on RDNA4 and fix int32 row offsets and unmasked scale/bias loads](https://github.com/ModelTC/LightX2V/pull/1775) | 🟢 Open | 2026-12-01 | — | +51 / -9 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1774 perf(fp8): store e4m3 directly in fp8_quantize_triton instead of an FP32 temporary plus a cast](https://github.com/ModelTC/LightX2V/pull/1774) | 🟢 Open | 2026-12-01 | — | +3 / -4 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1772 perf(lora): accumulate the LoRA up projection into the base GEMM output and scale the rank-sized intermediate](https://github.com/ModelTC/LightX2V/pull/1772) | 🟢 Open | 2026-12-01 | — | +10 / -4 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1771 fix(minimax_h3): use the portable Triton libdevice in the audio VAE kernel so it compiles on ROCm](https://github.com/ModelTC/LightX2V/pull/1771) | 🟢 Open | 2026-12-01 | — | +2 / -2 | — | — | — |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | [#10686 \[AMD\] sum_dim: use serial cumsum for small inner reductions](https://github.com/flagos-ai/FlagGems/pull/10686) | 🟢 Open | 2026-11-30 | — | +15 / -7 | ops/aten, size/Small | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3846 fix(sampling): sample top-p-only rows from their exact nucleus on triton](https://github.com/lightseekorg/tokenspeed/pull/3846) | 🟢 Open | 2026-11-27 | — | +1,408 / -117 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3846 fix(sampling): sample top-p-only rows from their exact nucleus on triton](https://github.com/lightseekorg/tokenspeed/pull/3846) | 🟢 Open | 2026-11-27 | — | +1,456 / -117 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#428 perf(amd): add gfx1100 chunk_kda_scaled_dot_kkt, grouped_gemm and absorbed_bmm_concat_cast_q_fp8](https://github.com/flagos-ai/FlagGems-sglang/pull/428) | 🟣 Merged | 2026-11-26 | 2026-11-26 | +763 / -0 | — | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3786 fix(cache): size and replay the Qwen GDN verify window for model-free DUMMY drafts](https://github.com/lightseekorg/tokenspeed/pull/3786) | 🟢 Open | 2026-11-25 | — | +81 / -3 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3786 fix(cache): size and replay the Qwen GDN verify window for model-free DUMMY drafts](https://github.com/lightseekorg/tokenspeed/pull/3786) | 🟢 Open | 2026-11-25 | — | +156 / -13 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#425 perf(amd): add gfx1100 dsv3_router_gemm and fused_recurrent_kda](https://github.com/flagos-ai/FlagGems-sglang/pull/425) | 🟣 Merged | 2026-11-25 | 2026-11-25 | +643 / -0 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3767 fix(sampling): verify each request of a mixed-filter batch against the DFlash2 draft q by its own filter kind](https://github.com/lightseekorg/tokenspeed/pull/3767) | 🟢 Open | 2026-11-24 | — | +443 / -51 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#421 perf(amd): add gfx1100 QSA, PLE and HC ops](https://github.com/flagos-ai/FlagGems-sglang/pull/421) | 🟣 Merged | 2026-11-23 | 2026-11-24 | +2,283 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#416 perf(amd): add gfx1100 awq_gemm and mla_kv_pack_quantize_fp8](https://github.com/flagos-ai/FlagGems-sglang/pull/416) | 🟣 Merged | 2026-11-20 | 2026-11-20 | +769 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#415 perf(amd): add gfx1100 triton_scaled_mm and w8a8_block_fp8_matmul](https://github.com/flagos-ai/FlagGems-sglang/pull/415) | 🟣 Merged | 2026-11-20 | 2026-11-20 | +1,921 / -0 | — | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3655 fix(sampling): count a chain's earlier draft tokens in triton_full verify penalties](https://github.com/lightseekorg/tokenspeed/pull/3655) | 🟢 Open | 2026-11-20 | — | +89 / -0 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3655 fix(sampling): count a chain's earlier draft tokens in triton_full verify penalties](https://github.com/lightseekorg/tokenspeed/pull/3655) | 🔴 Closed | 2026-11-20 | — | +89 / -0 | — | — | — |
 | [ROCm/aiter](https://github.com/ROCm/aiter) | [#8335 \[Config\] Add tuned gfx950 BF16 GEMM configs for Qwen3-14B decode](https://github.com/ROCm/aiter/pull/8335) | 🟢 Open | 2026-11-20 | — | +159 / -0 | Config | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3619 fix(spec): walk DFlash2 drafts greedily while the batch's verify does not read the recorded q](https://github.com/lightseekorg/tokenspeed/pull/3619) | 🟢 Open | 2026-11-19 | — | +253 / -17 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3619 fix(spec): walk DFlash2 drafts greedily while the batch's verify does not read the recorded q](https://github.com/lightseekorg/tokenspeed/pull/3619) | 🟢 Open | 2026-11-19 | — | +415 / -18 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#394 perf(amd): add gfx1100 fused_moe](https://github.com/flagos-ai/FlagGems-sglang/pull/394) | 🟣 Merged | 2026-11-18 | 2026-11-18 | +660 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#393 fix(amd): handle strided q in gfx1100 decode attention; tune gfx1100 GDN packed decode](https://github.com/flagos-ai/FlagGems-sglang/pull/393) | 🟣 Merged | 2026-11-18 | 2026-11-18 | +350 / -26 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#3579 perf(spec): project all sampled DSpark draft positions through the head in one pass](https://github.com/lightseekorg/tokenspeed/pull/3579) | 🔴 Closed | 2026-11-18 | — | +125 / -14 | — | — | — |
@@ -105,7 +105,7 @@
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#231 perf(amd): add gfx1100 causal_conv1d_fn, chunk_state_varlen and bmm_chunk](https://github.com/flagos-ai/FlagGems-sglang/pull/231) | 🟣 Merged | 2026-10-27 | 2026-10-28 | +578 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#205 Feat/amd gfx1100 moe](https://github.com/flagos-ai/FlagGems-sglang/pull/205) | 🟣 Merged | 2026-10-22 | 2026-10-22 | +1,310 / -0 | — | — | — |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [#63015 \[ROCm\]\[Perf\] Keep wvSplitK at YTILE 2 for N=5 on wave64 to avoid VGPR spills](https://github.com/vllm-project/vllm/pull/63015) | 🔴 Closed | 2026-10-22 | — | +9 / -0 | needs-rebase, rocm | — | — |
-| [ROCm/aiter](https://github.com/ROCm/aiter) | [#6755 \[Triton/Gluon\] gfx950 Gluon unified attention: mask stale V rows past the sequence end](https://github.com/ROCm/aiter/pull/6755) | 🟢 Open | 2026-10-21 | — | +168 / -1 | Triton/Gluon | — | — |
+| [ROCm/aiter](https://github.com/ROCm/aiter) | [#6755 \[Triton/Gluon\] gfx950 Gluon unified attention: mask stale V rows past the sequence end](https://github.com/ROCm/aiter/pull/6755) | 🟢 Open | 2026-10-21 | — | +168 / -1 | stale, Triton/Gluon | — | — |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [#62799 \[ROCm\]\[Perf\] Add Triton skinny GEMM for 6-128 rows on RDNA4](https://github.com/vllm-project/vllm/pull/62799) | 🟢 Open | 2026-10-21 | — | +317 / -7 | dflash, needs-rebase, qwen, rocm | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#199 perf(amd): add gfx1100 w8a8_block_int8_matmul and context_attention](https://github.com/flagos-ai/FlagGems-sglang/pull/199) | 🟣 Merged | 2026-10-21 | 2026-10-21 | +567 / -20 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1614 \[Perf\] Compute neopp patch and dense embedding convs as GEMM](https://github.com/ModelTC/LightX2V/pull/1614) | 🟣 Merged | 2026-10-14 | 2026-10-15 | +33 / -12 | — | — | — |
