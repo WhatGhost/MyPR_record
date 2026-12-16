@@ -8,17 +8,17 @@
 
 | PR 总数 | 已合并 | Open | 未合并关闭 | Draft | 贡献仓库 | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 113 | 73 | 30 | 10 | 1 | 28 | 88.0% | 64.6% |
+| 113 | 75 | 28 | 10 | 1 | 28 | 88.2% | 66.4% |
 
 | 新增代码 | 删除代码 | 变更文件 |
 | ---: | ---: | ---: |
-| +244,573 | -1,516 | 1,163 |
+| +244,614 | -1,622 | 1,164 |
 
 ## 年度统计
 
 | 年份 | PR | 已合并 | Open | 未合并关闭 | 贡献仓库 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 88 | 52 | 30 | 6 | 20 |
+| 2026 | 88 | 54 | 28 | 6 | 20 |
 | 2025 | 3 | 1 | 0 | 2 | 2 |
 | 2024 | 2 | 2 | 0 | 0 | 1 |
 | 2023 | 9 | 9 | 0 | 0 | 2 |
@@ -31,7 +31,7 @@
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 21 | 21 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 10 | 0 | 8 | 2 | 0 | 0.0% | 0.0% |
-| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | 9 | 6 | 3 | 0 | 0 | 100.0% | 66.7% |
+| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | 9 | 8 | 1 | 0 | 0 | 100.0% | 88.9% |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | 8 | 3 | 5 | 0 | 0 | 100.0% | 37.5% |
 | [PaddlePaddle/CINN](https://github.com/PaddlePaddle/CINN) | 7 | 7 | 0 | 0 | 0 | 100.0% | 100.0% |
 | [Prism-Shadow/penguin-harness](https://github.com/Prism-Shadow/penguin-harness) | 6 | 6 | 0 | 0 | 0 | 100.0% | 100.0% |
@@ -67,13 +67,13 @@
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4723 fix(attention): name the flags that free memory in cache-sizing refusals](https://github.com/lightseekorg/tokenspeed/pull/4723) | 🟢 Open | 2026-12-15 | — | +62 / -8 | — | — | — |
 | [flagos-ai/sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL) | [#246 \[AMD\] Make hipBLASLt GEMMs batch invariant by default (depends on #157)](https://github.com/flagos-ai/sglang-plugin-FL/pull/246) | 🟢 Open | 2026-12-15 | — | +1,138 / -2 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4715 fix(comm): keep AMD GPUs without Iris kernels off the Iris all-reduce](https://github.com/lightseekorg/tokenspeed/pull/4715) | 🟢 Open | 2026-12-15 | — | +98 / -22 | — | — | — |
-| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1798 aiter_attn: bhsd views on RDNA4 (gfx1200/gfx1201) so CK FMHA schedules workgroups head-major](https://github.com/ModelTC/LightX2V/pull/1798) | 🟢 Open | 2026-12-10 | — | +30 / -0 | — | — | — |
+| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1798 aiter_attn: bhsd views on RDNA4 (gfx1200/gfx1201) so CK FMHA schedules workgroups head-major](https://github.com/ModelTC/LightX2V/pull/1798) | 🟣 Merged | 2026-12-10 | 2026-12-16 | +53 / -29 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4414 perf(spec): score DFlash2 candidates through the FP8 head copy without the vocabulary-parallel top-k](https://github.com/lightseekorg/tokenspeed/pull/4414) | 🟢 Open | 2026-12-09 | — | +616 / -19 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#449 perf(amd): add gfx942 kernels for six per-head norm / RoPE ops](https://github.com/flagos-ai/FlagGems-sglang/pull/449) | 🟣 Merged | 2026-12-08 | 2026-12-11 | +1,487 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#445 fix(amd): add gfx942 backend and fix six ops that fail on it](https://github.com/flagos-ai/FlagGems-sglang/pull/445) | 🟣 Merged | 2026-12-03 | 2026-12-04 | +571 / -0 | — | — | — |
 | [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | [#1 Test Buildkite ROCm CI for PR #913](https://github.com/WhatGhost/vllm-gr/pull/1) | 🟢 Open | 2026-12-02 | — | +3,587 / -48 | ready | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟢 Open | 2026-12-01 | — | +80 / -19 | — | — | — |
-| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1776 perf(minimax_h3): allow aiter_attn in the video VAE and accept dense 4-D input in aiter_attn](https://github.com/ModelTC/LightX2V/pull/1776) | 🟢 Open | 2026-12-01 | — | +9 / -2 | — | — | — |
+| [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1776 perf(minimax_h3): allow aiter_attn in the video VAE and accept dense 4-D input in aiter_attn](https://github.com/ModelTC/LightX2V/pull/1776) | 🟣 Merged | 2026-12-01 | 2026-12-16 | +27 / -79 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1775 perf(fp8): use one tuned fp8-triton GEMM config on RDNA4 and fix int32 row offsets and unmasked scale/bias loads](https://github.com/ModelTC/LightX2V/pull/1775) | 🟢 Open | 2026-12-01 | — | +51 / -9 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1774 perf(fp8): store e4m3 directly in fp8_quantize_triton instead of an FP32 temporary plus a cast](https://github.com/ModelTC/LightX2V/pull/1774) | 🟣 Merged | 2026-12-01 | 2026-12-14 | +3 / -4 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1772 perf(lora): accumulate the LoRA up projection into the base GEMM output and scale the rank-sized intermediate](https://github.com/ModelTC/LightX2V/pull/1772) | 🟣 Merged | 2026-12-01 | 2026-12-15 | +36 / -23 | — | — | — |
