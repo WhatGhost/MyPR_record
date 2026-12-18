@@ -12,7 +12,7 @@
 
 | 新增代码 | 删除代码 | 变更文件 |
 | ---: | ---: | ---: |
-| +245,307 | -2,050 | 1,186 |
+| +246,506 | -2,049 | 1,198 |
 
 ## 年度统计
 
@@ -101,7 +101,7 @@
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [#67013 \[ROCm\]\[Attention\] Support non-causal attention in ROCM_AITER_UNIFIED_ATTN](https://github.com/vllm-project/vllm/pull/67013) | 🟢 Open | 2026-11-11 | — | +52 / -6 | rocm | — | — |
 | [ROCm/aiter](https://github.com/ROCm/aiter) | [#7817 \[Triton/Gluon\] unified_attention: run causal=False on the gfx950 Gluon kernel](https://github.com/ROCm/aiter/pull/7817) | 🟢 Open | 2026-11-11 | — | +375 / -6 | Triton/Gluon | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#331 perf(amd): gfx1100 backends for emb LoRA-A, qkv LoRA-B, and get_target_cache_loc](https://github.com/flagos-ai/FlagGems-sglang/pull/331) | 🟣 Merged | 2026-11-09 | 2026-11-10 | +1,260 / -0 | — | — | — |
-| [flagos-ai/sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL) | [#174 fix(distributed): use a dedicated FlagCX communicator for the PP receive all_gather](https://github.com/flagos-ai/sglang-plugin-FL/pull/174) | 🟢 Open | 2026-11-06 | — | +273 / -4 | — | — | — |
+| [flagos-ai/sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL) | [#174 \[AMD\] Use a dedicated FlagCX communicator for the PP receive all_gather (depends on #157)](https://github.com/flagos-ai/sglang-plugin-FL/pull/174) | 🟢 Open | 2026-11-06 | — | +1,472 / -3 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#298 perf(amd): add gfx1100 tiny_n_gemm and top_p_renorm; fix the generic tiny_n_gemm K tail](https://github.com/flagos-ai/FlagGems-sglang/pull/298) | 🟣 Merged | 2026-11-06 | 2026-11-09 | +540 / -3 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#290 fix(amd): gfx1100 residual_gate_add rounding and silu_and_mul_masked without autotuning](https://github.com/flagos-ai/FlagGems-sglang/pull/290) | 🟣 Merged | 2026-11-04 | 2026-11-05 | +236 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#289 fix(ops): rmsnorm_scale_shift widths, qk_head_layernorm GQA and silu_and_mul_masked launches](https://github.com/flagos-ai/FlagGems-sglang/pull/289) | 🟣 Merged | 2026-11-04 | 2026-11-05 | +84 / -17 | — | — | — |
