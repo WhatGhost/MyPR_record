@@ -8,7 +8,7 @@
 
 | PR 总数 | 已合并 | Open | 未合并关闭 | Draft | 贡献仓库 | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 138 | 91 | 35 | 12 | 2 | 29 | 88.3% | 65.9% |
+| 138 | 94 | 32 | 12 | 2 | 29 | 88.7% | 68.1% |
 
 | 新增代码 | 删除代码 | 变更文件 |
 | ---: | ---: | ---: |
@@ -18,7 +18,7 @@
 
 | 年份 | PR | 已合并 | Open | 未合并关闭 | 贡献仓库 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2026 | 113 | 70 | 35 | 8 | 21 |
+| 2026 | 113 | 73 | 32 | 8 | 21 |
 | 2025 | 3 | 1 | 0 | 2 | 2 |
 | 2024 | 2 | 2 | 0 | 0 | 1 |
 | 2023 | 9 | 9 | 0 | 0 | 2 |
@@ -29,8 +29,8 @@
 
 | 仓库 | PR | 已合并 | Open | 未合并关闭 | Draft | 已结束 PR 合并率 | 总体合并率（含 Open） |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 24 | 23 | 1 | 0 | 0 | 100.0% | 95.8% |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 22 | 10 | 8 | 4 | 1 | 71.4% | 45.5% |
+| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | 24 | 24 | 0 | 0 | 0 | 100.0% | 100.0% |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | 22 | 12 | 6 | 4 | 1 | 75.0% | 54.5% |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | 16 | 10 | 6 | 0 | 0 | 100.0% | 62.5% |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | 8 | 3 | 5 | 0 | 0 | 100.0% | 37.5% |
 | [PaddlePaddle/CINN](https://github.com/PaddlePaddle/CINN) | 7 | 7 | 0 | 0 | 0 | 100.0% | 100.0% |
@@ -66,7 +66,7 @@
 | 仓库 | Pull Request | 状态 | 创建日期 | 合并日期 | 代码变更 | 标签 | 分类 | 备注 |
 | --- | --- | --- | --- | --- | ---: | --- | --- | --- |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1930 feat(rocm): add an FP8 attention kernel for MiniMax-H3 on RDNA4](https://github.com/ModelTC/LightX2V/pull/1930) | 🟢 Open | 2026-12-30 | — | +864 / -0 | — | — | — |
-| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#528 perf(amd): add gfx942 kernels for four hyper-connection ops](https://github.com/flagos-ai/FlagGems-sglang/pull/528) | 🟢 Open | 2026-12-30 | — | +1,076 / -6 | — | — | — |
+| [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#528 perf(amd): add gfx942 kernels for four hyper-connection ops](https://github.com/flagos-ai/FlagGems-sglang/pull/528) | 🟣 Merged | 2026-12-30 | 2026-12-31 | +1,076 / -6 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#5432 perf(rdna4): pick the decode GEMM for square BF16 weights](https://github.com/lightseekorg/tokenspeed/pull/5432) | 🟣 Merged | 2026-12-30 | 2026-12-30 | +96 / -2 | — | — | — |
 | [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | [#2 Verify updated ROCm CI on W7900D (b8048f05)](https://github.com/WhatGhost/vllm-gr/pull/2) | 🟢 Open | 2026-12-29 | — | +1,961 / -29 | ready | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1907 fix(rocm): make fp8-triton work again and restore its Triton GEMM on RDNA4](https://github.com/ModelTC/LightX2V/pull/1907) | 🟣 Merged | 2026-12-28 | 2026-12-29 | +143 / -7 | — | — | — |
@@ -90,7 +90,7 @@
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1860 fix(rocm): use AITER varlen for dense 4D attention on RDNA4](https://github.com/ModelTC/LightX2V/pull/1860) | 🟢 Open | 2026-12-22 | — | +5 / -3 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4761 fix(cache): reserve Qwen4-Exp verify workspaces for DUMMY drafts](https://github.com/lightseekorg/tokenspeed/pull/4761) | 🟢 Open | 2026-12-16 | — | +125 / -38 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4762 perf(amd): tune gfx950 weight-only FP8 GEMV for DFlash2 draft projections](https://github.com/lightseekorg/tokenspeed/pull/4762) | 🟣 Merged | 2026-12-16 | 2026-12-30 | +321 / -64 | — | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4723 fix(attention): name the flags that free memory in cache-sizing refusals](https://github.com/lightseekorg/tokenspeed/pull/4723) | 🟢 Open | 2026-12-15 | — | +102 / -14 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4723 fix(attention): name the flags that free memory in cache-sizing refusals](https://github.com/lightseekorg/tokenspeed/pull/4723) | 🟣 Merged | 2026-12-15 | 2026-12-31 | +102 / -14 | — | — | — |
 | [flagos-ai/sglang-plugin-FL](https://github.com/flagos-ai/sglang-plugin-FL) | [#246 \[AMD\] Make hipBLASLt GEMMs batch invariant by default](https://github.com/flagos-ai/sglang-plugin-FL/pull/246) | 🟣 Merged | 2026-12-15 | 2026-12-28 | +24 / -0 | — | — | — |
 | [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4715 fix(comm): keep AMD GPUs without Iris kernels off the Iris all-reduce](https://github.com/lightseekorg/tokenspeed/pull/4715) | 🟣 Merged | 2026-12-15 | 2026-12-24 | +98 / -22 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1798 aiter_attn: bhsd views on RDNA4 (gfx1200/gfx1201) so CK FMHA schedules workgroups head-major](https://github.com/ModelTC/LightX2V/pull/1798) | 🟣 Merged | 2026-12-10 | 2026-12-16 | +53 / -29 | — | — | — |
@@ -98,7 +98,7 @@
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#449 perf(amd): add gfx942 kernels for six per-head norm / RoPE ops](https://github.com/flagos-ai/FlagGems-sglang/pull/449) | 🟣 Merged | 2026-12-08 | 2026-12-11 | +1,487 / -0 | — | — | — |
 | [flagos-ai/FlagGems-sglang](https://github.com/flagos-ai/FlagGems-sglang) | [#445 fix(amd): add gfx942 backend and fix six ops that fail on it](https://github.com/flagos-ai/FlagGems-sglang/pull/445) | 🟣 Merged | 2026-12-03 | 2026-12-04 | +571 / -0 | — | — | — |
 | [WhatGhost/vllm-gr](https://github.com/WhatGhost/vllm-gr) | [#1 Test Buildkite ROCm CI for PR #913](https://github.com/WhatGhost/vllm-gr/pull/1) | 🟢 Open | 2026-12-02 | — | +3,587 / -48 | ready | — | — |
-| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟢 Open | 2026-12-01 | — | +82 / -19 | — | — | — |
+| [lightseekorg/tokenspeed](https://github.com/lightseekorg/tokenspeed) | [#4054 perf(gdn): spread the gfx950 verify's T x T algebra over the lanes](https://github.com/lightseekorg/tokenspeed/pull/4054) | 🟣 Merged | 2026-12-01 | 2026-12-31 | +82 / -19 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1776 perf(minimax_h3): allow aiter_attn in the video VAE and accept dense 4-D input in aiter_attn](https://github.com/ModelTC/LightX2V/pull/1776) | 🟣 Merged | 2026-12-01 | 2026-12-16 | +27 / -79 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1775 perf(fp8): use one tuned fp8-triton GEMM config on RDNA4 and fix int32 row offsets and unmasked scale/bias loads](https://github.com/ModelTC/LightX2V/pull/1775) | 🟣 Merged | 2026-12-01 | 2026-12-16 | +103 / -263 | — | — | — |
 | [ModelTC/LightX2V](https://github.com/ModelTC/LightX2V) | [#1774 perf(fp8): store e4m3 directly in fp8_quantize_triton instead of an FP32 temporary plus a cast](https://github.com/ModelTC/LightX2V/pull/1774) | 🟣 Merged | 2026-12-01 | 2026-12-14 | +3 / -4 | — | — | — |
@@ -146,7 +146,7 @@
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | [#5918 \[AMD\] Add CDNA4 split softmax](https://github.com/flagos-ai/FlagGems/pull/5918) | 🟢 Open | 2026-09-02 | — | +549 / -0 | size/Large, status/needs-cla, tests, vendor/AMD | — | — |
 | [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | [#5869 \[AMD\] Add CDNA3 split softmax](https://github.com/flagos-ai/FlagGems/pull/5869) | 🟢 Open | 2026-08-31 | — | +693 / -0 | size/Large, status/needs-cla, tests, vendor/AMD | — | — |
 | [AMD-AGI/Hyperloom](https://github.com/AMD-AGI/Hyperloom) | [#1267 fix(provenance,patcher): a declared framework venv wins over the orchestrator's interpreter](https://github.com/AMD-AGI/Hyperloom/pull/1267) | 🟣 Merged | 2026-08-24 | 2026-08-31 | +355 / -50 | — | — | — |
-| [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | [#5702 \[AMD\] Add RDNA3 split softmax](https://github.com/flagos-ai/FlagGems/pull/5702) | 🟢 Open | 2026-08-24 | — | +318 / -15 | size/Medium, status/needs-rebase, tests, vendor/AMD | — | — |
+| [flagos-ai/FlagGems](https://github.com/flagos-ai/FlagGems) | [#5702 \[AMD\] Add RDNA3 split softmax](https://github.com/flagos-ai/FlagGems/pull/5702) | 🟢 Open | 2026-08-24 | — | +318 / -15 | size/Medium, status/needs-cla, tests, vendor/AMD | — | — |
 | [vllm-project/vllm-gguf-plugin](https://github.com/vllm-project/vllm-gguf-plugin) | [#117 \[Refactor\] Drop the GGUF draft workarounds now that vLLM covers them ](https://github.com/vllm-project/vllm-gguf-plugin/pull/117) | ⚪ Draft | 2026-08-21 | — | +2,359 / -30 | — | — | — |
 | [vllm-project/vllm](https://github.com/vllm-project/vllm) | [#53214 \[Spec Decode\] Support single-file checkpoints for target and draft models](https://github.com/vllm-project/vllm/pull/53214) | 🟢 Open | 2026-08-21 | — | +182 / -6 | needs-rebase | — | — |
 | [AMD-AGI/Hyperloom](https://github.com/AMD-AGI/Hyperloom) | [#1246 fix(writeback): stack every applied explore winner, not just the best…](https://github.com/AMD-AGI/Hyperloom/pull/1246) | 🔴 Closed | 2026-08-20 | — | +72 / -11 | — | — | — |
